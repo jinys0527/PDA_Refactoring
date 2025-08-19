@@ -91,27 +91,3 @@ const AssetManager::AnimationClips& AssetManager::GetClips(const std::wstring& k
 	static const AnimationClips empty;
 	return empty;
 }
-
-const UIData& AssetManager::GetUI(const std::wstring& key) const
-{
-	auto it = m_UIs.find(key);
-	if (it != m_UIs.end())
-	{
-		return it->second;
-	}
-
-	static const UIData empty;
-	return empty;
-}
-
-const MapData& AssetManager::GetMap(const std::wstring& key) const
-{
-	auto it = m_Maps.find(key);
-	if (it != m_Maps.end())
-	{
-		return it->second;
-	}
-
-	static const MapData empty;
-	return empty;
-}

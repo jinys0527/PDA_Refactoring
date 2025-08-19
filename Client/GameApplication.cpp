@@ -9,14 +9,20 @@
 
 #include "CameraComponent.h"
 #include "Background.h"
+
+#include "PlayerObject.h"
+#include "RunPlayerController.h"
+
+#ifdef _EDITOR
 #include <imgui.h>
 #include <imgui_impl_dx11.h>
 #include <imgui_impl_win32.h>
 
 extern IMGUI_IMPL_API LRESULT ImGui_ImplWin32_WndProcHandler(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lParam);
+#endif // _EDITOR
 
-#include "PlayerObject.h"
-#include "RunPlayerController.h"
+
+
 
 bool GameApplication::Initialize()
 {

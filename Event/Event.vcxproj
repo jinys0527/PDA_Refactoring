@@ -240,11 +240,9 @@
     <ClInclude Include="Event.h" />
     <ClInclude Include="EventDispatcher.h" />
     <ClInclude Include="IEventListener.h" />
-    <ClInclude Include="TestListener.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="EventDispatcher.cpp" />
-    <ClCompile Include="TestListener.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\D2DCommon\D2DCommon.vcxproj">

@@ -5,7 +5,10 @@
 #include "Engine.h"
 #include "SceneManager.h"
 #include "SoundManager.h"
+#ifdef _EDITOR
 #include "Editor.h"
+#endif // _EDITOR
+
 
 class GameObject;
 class CameraObject;
@@ -37,10 +40,6 @@ private:
 	
 	void OnResize(int width, int height) override;
 	void OnClose() override;
-
-	//GameObject* m_Player;
-	//GameObject* m_Obstacle;
-
 
 #ifdef _EDITOR
 	Editor& m_Editor;

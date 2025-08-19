@@ -24,12 +24,6 @@
     <ClInclude Include="AnimationClip.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="MapData.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="UIData.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="JsonParser.h">
       <Filter>Header Files</Filter>
     </ClInclude>
@@ -45,12 +39,6 @@
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="AnimationClip.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="MapData.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="UIData.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="JsonParser.cpp">

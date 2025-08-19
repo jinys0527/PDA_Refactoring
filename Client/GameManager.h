@@ -3,15 +3,6 @@
 #include "FSM.h"
 #include "EventDispatcher.h"
 
-//enum class DeathReason {
-//	Obstacle1,
-//	Obstacle2,
-//	Obstacle3,
-//	BossAttack1,
-//	BossAttack2,
-//	BOssAttack3
-//};
-
 class GameManager : public IEventListener
 {
 public:

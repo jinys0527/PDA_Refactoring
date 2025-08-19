@@ -185,7 +185,7 @@
       <PrecompiledHeader>Use</PrecompiledHeader>
       <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
       <LanguageStandard>Default</LanguageStandard>
-      <AdditionalIncludeDirectories>$(SolutionDir)D2DCommon; $(SolutionDir)Engine; $(SolutionDir)GameObject; $(SolutionDir)Event; $(SolutionDir)ResourceManager;</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(SolutionDir)D2DCommon;$(SolutionDir)Core;$(SolutionDir)GameObject;$(SolutionDir)Event;$(SolutionDir)ResourceManager</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
